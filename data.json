@@ -1,14 +1,78 @@
 {
- "site": {
-  "email": "",
-  "instagram": "",
-  "linkedin": ""
- },
- "cv": [
-  [
-   "2025–",
-   "Grado en Arquitectura · Universidad CEU San Pablo, Madrid"
+  "site": {
+    "email": "",
+    "instagram": "",
+    "linkedin": ""
+  },
+  "cv": [
+    [
+      "2025–",
+      "Grado en Arquitectura · Universidad CEU San Pablo, Madrid"
+    ]
+  ],
+  "items": [
+    {
+      "id": "miz4casa01ag",
+      "title": "Casa de sombras y agua · Placas de sombra",
+      "type": "Proyecto",
+      "status": "En curso",
+      "date": "2026-12-10",
+      "year": "2026",
+      "place": "Dehesa con pinos",
+      "author": "Rocío Oliveros",
+      "course": "Proyectos Arquitectónicos I, 2º",
+      "tags": [
+        "Proyectos I",
+        "dehesa",
+        "placas de sombra",
+        "maqueta 1/250",
+        "pilares",
+        "topografía",
+        "ladera"
+      ],
+      "desc": "",
+      "web": "Proyecto de Proyectos Arquitectónicos I (2º). En una ladera de la dehesa, una nube de placas de sombra sobre pilares baja escalonada siguiendo las curvas del terreno. Las placas nacen de discos que se funden a la misma cota, como en la maqueta 1/250.",
+      "link": "https://claude.ai/artifact/EM7PaNnw5DWvm1PAkGSkaZ",
+      "imgs": [
+        {
+          "id": "ae76d31aca62291590b45f3f40005a21",
+          "name": "Render · acabado maqueta",
+          "url": "/_blob/ae76d31aca62291590b45f3f40005a21",
+          "src": "img/miz4casa01ag-ae76d31aca62291590b45f3f40005a21.jpg"
+        },
+        {
+          "id": "89376cc4b5ea6483f280470e46718605",
+          "name": "Render · realista con árboles",
+          "url": "/_blob/89376cc4b5ea6483f280470e46718605",
+          "src": "img/miz4casa01ag-89376cc4b5ea6483f280470e46718605.jpg"
+        },
+        {
+          "id": "15e24a1760948a4ef61ca125a98d1599",
+          "name": "Planta de placas con cotas",
+          "url": "/_blob/15e24a1760948a4ef61ca125a98d1599",
+          "src": "img/miz4casa01ag-15e24a1760948a4ef61ca125a98d1599.jpg"
+        },
+        {
+          "id": "9fab476da6f9b2be1d5705a7bbf7cc50",
+          "name": "Foto maqueta · cenital",
+          "url": "/_blob/9fab476da6f9b2be1d5705a7bbf7cc50",
+          "src": "img/miz4casa01ag-9fab476da6f9b2be1d5705a7bbf7cc50.jpg"
+        },
+        {
+          "id": "82ed25995ffce08c27495c2c234767d0",
+          "name": "Foto maqueta · lateral",
+          "url": "/_blob/82ed25995ffce08c27495c2c234767d0",
+          "src": "img/miz4casa01ag-82ed25995ffce08c27495c2c234767d0.jpg"
+        },
+        {
+          "id": "582cc9b6e22f29bee015a702371850cb",
+          "name": "Foto planta de discos",
+          "url": "/_blob/582cc9b6e22f29bee015a702371850cb",
+          "src": "img/miz4casa01ag-582cc9b6e22f29bee015a702371850cb.jpg"
+        }
+      ],
+      "files": [],
+      "updated": "2026-12-11T02:10:00Z"
+    }
   ]
- ],
- "items": []
 }
